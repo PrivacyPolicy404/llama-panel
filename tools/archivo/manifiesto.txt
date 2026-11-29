@@ -26,7 +26,7 @@ local:/mnt/hdd1/gen/models | Huihui-Qwen3.6-35B-A3B-abliterated* | modelos/qwen3
 git:~/llama.cpp | - | conocimiento/llama.cpp-fork | ok | El fork con los parches (rama ot-host-buffers y todas las demás)
 git:https://github.com/ggml-org/llama.cpp | - | conocimiento/llama.cpp-oficial | ok | llama.cpp oficial, incluye llama-quantize, llama-imatrix y llama-cvector-generator
 git:~/llama-panel | - | conocimiento/llama-panel | ok | Este repo: panel, parches, notas y bitácora de rendimiento
-git:https://github.com/p-e-w/heretic | - | conocimiento/heretic | verificar | Heretic: abliteración automática
+git:https://github.com/p-e-w/heretic | - | conocimiento/heretic | ok | Heretic: abliteración automática. Archivado (solo lectura) por su autor el 2026-11-28; última versión 2.1.0 (2026-11-08)
 url:https://arxiv.org/pdf/2406.11717 | arditi-2024-refusal-single-direction.pdf | conocimiento/papers-abliteracion | ok | Arditi et al. 2024, "Refusal in LLMs is mediated by a single direction": la base de la abliteración
 url:https://arxiv.org/pdf/2604.17413 | open-weight-paradox.pdf | conocimiento/papers-politica | ok | "The Open-Weight Paradox": por qué restringir pesos puede ir contra la seguridad
 
