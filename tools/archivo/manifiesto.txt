@@ -16,6 +16,8 @@
 #           y se cambie a ok (o se corre con --incluir-sin-verificar)
 #
 # Tamaños aproximados; `archivar.py tamanos N` da los reales.
+# Reparto: etapas 1 y 3-6 (~925 GB) al HDD de 1 TB; la etapa 2 (código y papers) al NVMe, más copias en un
+# pendrive y la laptop.
 
 [1] Lo que ya corre en esta PC (sin internet) · ~130 GB
 local:~/models-nvme/qwen3.8-flash-next-hcq8 | * | modelos/qwen3.8-flash-next-hcq8 | ok | Flash-Next GSQ-RCO abliterado (SC117) Q2_0 con hc en Q8_0: el de todos los días. El shard de n-gramas es enlace duro del original y se guarda una sola vez
@@ -40,15 +42,16 @@ hf:bartowski/Qwen_Qwen3.8-27B-GGUF | *Q4_K_M*, *Q6_K*, !*Q6_K_L*, *mmproj*f16* |
 hf:huihui-ai/Huihui-Qwen3.6-35B-A3B-abliterated-GGUF | *Q6_K*, !*Q6_K_L* | modelos/qwen3.6-35b-a3b-huihui-q6 | verificar | Q6_K del rápido: casi igual a Q8 y ~25 % más lento que el Q4
 hf:ISTA-DASLab/Qwen3.8-Flash-Next-GSQ-RCO-Coder-GGUF | * | modelos/qwen3.8-flash-next-coder-ista | verificar | Coder podado a 256 expertos (entra hoy). Si hay más de una cuantización en el repo, achicar el patrón
 
-[5] DeepSeek V4 Flash: para el upgrade a 96-128 GB · ~315 GB
-hf:tarruda/DeepSeek-V4-Flash-0731-GGUF | *Q2_K*, !*Q2_K_*, *Q3_K*, !*Q3_K_* | modelos/deepseek-v4-flash-0731 | ok | Q2_K (~92 GB, entra con 96 GB + 24 GB de VRAM) y Q3_K (~119 GB, para 128 GB). Necesita llama.cpp con soporte de V4 (PR #22378 o un fork)
+[5] DeepSeek V4 Flash: para el upgrade a 96 GB · ~200 GB
+hf:tarruda/DeepSeek-V4-Flash-0731-GGUF | *Q2_K*, !*Q2_K_* | modelos/deepseek-v4-flash-0731 | ok | Q2_K (~92 GB, entra con 96 GB + 24 GB de VRAM). Necesita llama.cpp con soporte de V4 (PR #22378 o un fork)
 hf:unsloth/DeepSeek-V4-Flash-GGUF | *UD-IQ3_XXS* | modelos/deepseek-v4-flash-unsloth-iq3xxs | verificar | UD-IQ3_XXS (~104 GB): el punto medio. Ojo: algunas guías dicen que imatrix falla en V4
 
-[6] Otras familias · ~230 GB
+[6] Otras familias · ~150 GB
 hf:unsloth/GLM-4.5-Air-GGUF | *UD-Q4_K_XL* | modelos/glm-4.5-air-q4 | ok | El último Air de GLM (no salió GLM-5 Air)
-hf:bartowski/zai-org_GLM-4.5-Air-GGUF | *Q5_K_M* | modelos/glm-4.5-air-q5 | ok | Q5_K_M (~84 GB) para el upgrade
 hf:ggml-org/gpt-oss-120b-GGUF | * | modelos/gpt-oss-120b | verificar | MXFP4 nativo (~59 GB), cómodo con 96 GB
 hf:unsloth/gemma-4-26B-A4B-it-GGUF | *Q4_K_M* | modelos/gemma-4-26b-a4b | verificar | Otra familia (Google), MoE chico
 
-[7] Opcional: Flash-Next original en BF16 · ~285 GB
+[7] Opcional: si sobra lugar o con 128 GB de RAM · ~490 GB (no entra en el disco de 1 TB)
 hf:Qwen/Qwen3.8-Flash-Next | * | fuentes/qwen3.8-flash-next-original-bf16 | verificar | Sin abliterar. Solo si sobra lugar o si el BF16 de SC117 no existe
+hf:tarruda/DeepSeek-V4-Flash-0731-GGUF | *Q3_K*, !*Q3_K_* | modelos/deepseek-v4-flash-0731-q3 | ok | Q3_K (~119 GB): necesita 128 GB de RAM
+hf:bartowski/zai-org_GLM-4.5-Air-GGUF | *Q5_K_M* | modelos/glm-4.5-air-q5 | ok | Q5_K_M (~84 GB) para el upgrade
