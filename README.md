@@ -226,7 +226,12 @@ The main one exists because of large MoE models that don't fit in VRAM, such as 
 - Upstream llama.cpp only allows pinning everything or nothing. The patch lets you pick which layers to pin with
   `-ot ...=Vulkan_Host`: 44 of 48 layers fit under the cap.
 
-Without the patch that model doesn't load with the panel's settings; the other models don't need it.
+Flash-Next needs the patch with the panel's settings. The published performance figures are from
+Qwen3.8-Flash-Next `Q2_0`, the model the fork was originally tuned for.
+
+**Qwen4-35B-A3B ISTA (`IQ3_XXS`).** On the same 8 GB RX 580, build 12745 ([`b5558bbe5`](https://github.com/PrivacyPolicy404/llama.cpp/commit/b5558bbe5))
+loaded the model and completed a short chat request over Vulkan with 163,840 tokens of configured context.
+This check records the build and configuration used for ISTA.
 
 **Want to run Qwen3.8-Flash-Next at ~20 tok/s on an RX 580?** [docs/flash-next-rx580.md](docs/flash-next-rx580.md)
 has the exact panel configuration, and the fork's guide

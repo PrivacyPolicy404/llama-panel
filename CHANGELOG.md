@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1 (2026-12-08)
+
+- Documented the llama.cpp build used to load Qwen4-35B-A3B ISTA on an 8 GB RX 580 with a configured context of 163,840 tokens.
+- Identified Qwen3.8-Flash-Next `Q2_0` as the model used for the fork's published benchmarks.
+
 ## 0.3.0 (2026-11-23)
 
 The Buddy, complete. / El Compañero completo.

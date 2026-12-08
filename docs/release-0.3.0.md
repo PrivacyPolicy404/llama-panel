@@ -30,6 +30,12 @@ The full list is in [CHANGELOG.md](https://github.com/PrivacyPolicy404/llama-pan
 
 **Tested on** AMD RX 580 8 GB with Vulkan (RADV) on Kubuntu, and an NVIDIA RTX 2060 Max-Q with CUDA on WSL2 (Ubuntu).
 
+**llama.cpp compatibility note (December 8, 2026).** Qwen4-35B-A3B ISTA (`IQ3_XXS`) loaded and completed
+a short chat request at a configured context of 163,840 tokens on an 8 GB RX 580 with Vulkan.
+The test used build 12745 ([`b5558bbe5`](https://github.com/PrivacyPolicy404/llama.cpp/commit/b5558bbe5)) of the
+[`ot-host-buffers` fork](https://github.com/PrivacyPolicy404/llama.cpp). The performance figures in
+that fork cover Qwen3.8-Flash-Next `Q2_0`, its original optimization target.
+
 **Security:** the panel is meant for a trusted local network. The model ports (8080 and 5001) have no
 authentication: do not expose them to the internet.
 

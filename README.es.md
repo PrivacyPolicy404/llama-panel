@@ -228,7 +228,12 @@ El principal existe por los modelos MoE grandes que no entran en la VRAM, como Q
 - llama.cpp oficial solo permite fijar todo o nada. El parche deja elegir qué capas fijar con `-ot ...=Vulkan_Host`:
   así entran 44 de 48 capas en el tope.
 
-Sin el parche ese modelo no carga con la configuración del panel; el resto de los modelos no lo necesita.
+Flash-Next necesita el parche con la configuración del panel. Las cifras de rendimiento publicadas
+corresponden a Qwen3.8-Flash-Next `Q2_0`, el modelo para el que se optimizó el fork originalmente.
+
+**Qwen4-35B-A3B ISTA (`IQ3_XXS`).** En la misma RX 580 de 8 GB, la build 12745 ([`b5558bbe5`](https://github.com/PrivacyPolicy404/llama.cpp/commit/b5558bbe5))
+cargó el modelo y completó una consulta corta por Vulkan con 163.840 tokens de contexto configurado.
+La prueba deja registrada la build y la configuración usadas para ISTA.
 
 **¿Querés correr Qwen3.8-Flash-Next a ~20 tok/s en una RX 580?** [docs/flash-next-rx580.md](docs/flash-next-rx580.md)
 (en inglés) tiene la configuración exacta del panel, y la guía del fork
